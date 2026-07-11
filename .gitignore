@@ -1,0 +1,17 @@
+# macOS noise
+.DS_Store
+**/.DS_Store
+
+# The reference/ folder holds this machine's private working documents:
+# - config-current.plist and HACKINTOSH-NOTES.md contain SMBIOS serials
+# - EMERGENCY-RESTORE.md contains personal computer paths
+# - FIXES-ROADMAP.md contains home network details
+# They stay local. The README is the publishable, sanitized guide.
+# If you ever want to publish a config, generate fresh serials with GenSMBIOS first.
+reference/
+
+# Never commit Apple software, installers, or prebuilt EFI archives
+*.zip
+*.dmg
+*.pkg
+*.log
