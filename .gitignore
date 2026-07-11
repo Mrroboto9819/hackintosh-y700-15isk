@@ -10,8 +10,12 @@
 # If you ever want to publish a config, generate fresh serials with GenSMBIOS first.
 reference/
 
-# Never commit Apple software, installers, or prebuilt EFI archives
+# Never commit Apple software or installers
 *.zip
 *.dmg
 *.pkg
 *.log
+
+# The EFI/ folder in this repo IS meant to be public: its config.plist has
+# placeholder serials (SystemSerialNumber/MLB = GENERATE-YOUR-OWN). If you copy
+# a personal config over it, re-sanitize before committing.

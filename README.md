@@ -6,13 +6,11 @@ camera and working iOS development tools. It took several sessions, a few dead e
 and one genuinely obscure kernel bug hunt. Everything below was actually done and
 verified on the machine; where something failed or is impossible, I say so plainly.
 
-Written July 2026. The `reference/` folder contains the living documents from the
-build (rebuild playbook, task roadmap, emergency restore card, full project notes)
-and a copy of the final OpenCore `config.plist`.
-
-A note if you plan to share this: the config file contains SMBIOS serial numbers.
-If you publish your EFI anywhere, generate fresh serials with GenSMBIOS or
-OCAT first. Never reuse someone else's serials.
+Written July 2026. The `EFI/` folder in this repository is the complete, working
+OpenCore EFI from the machine, with one deliberate change: the SMBIOS identifiers
+(SystemSerialNumber, MLB, SystemUUID, ROM) are placeholders. Before booting with it,
+generate your own with GenSMBIOS or OCAT for model MacBookPro15,2 and fill them in.
+Never reuse serials you found on the internet.
 
 ---
 
@@ -54,8 +52,8 @@ fully accelerated.
 
 ## 3. The config essentials that make this laptop boot
 
-These are the decisions in `config.plist` that matter. The full file is in
-`reference/config-current.plist`.
+These are the decisions in `config.plist` that matter. The full file is at
+`EFI/OC/config.plist` in this repository (serials are placeholders, see above).
 
 Graphics (DeviceProperties for `PciRoot(0x0)/Pci(0x2,0x0)`):
 
